@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Work — Miheeka Gupta</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Londrina+Solid:wght@100;300;400;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="page-work">
+  <a class="pagenav" href="index.html">← HOME</a>
+  <section class="band band--check" id="work">
+    <div class="frame work" style="--ar: 490/358">
+
+      <div class="p peach" style="--x:14; --y:13; --w:464.5; --h:333"></div>
+
+      <img class="p toast" src="assets/toast.webp" alt="" style="--x:110; --y:36; --w:268.6" />
+
+      <!-- Book Illustration -->
+      <a class="p wl wl--star" href="story.html" aria-label="Book Illustration" style="--x:109.5; --y:30.6; --w:129; --h:131">
+        <svg viewBox="0 0 130 132" aria-hidden="true"><use href="#shape-star" /></svg>
+        <span class="wl__txt" style="--tx:31; --ty:67; --fs:17; --r:-15deg; --c:#f0525a">Book<br />Illustration</span>
+        <img class="wl__img" src="assets/book-cover-thumb.webp" alt="" style="--ix:69; --iy:44; --iw:18" />
+      </a>
+
+      <!-- Designed Thumbnails -->
+      <a class="p wl wl--oval" href="thumbnails.html" aria-label="Designed Thumbnails" style="--x:271; --y:52; --w:94; --h:65">
+        <svg viewBox="0 0 94 65" aria-hidden="true"><use href="#shape-oval" /></svg>
+        <span class="wl__txt" style="--tx:3; --ty:10; --fs:17; --c:#fff59b">Designed<br />Thumbnails</span>
+        <img class="wl__img" src="assets/thumb-pov.webp" alt="" style="--ix:74; --iy:10; --iw:16" />
+      </a>
+
+      <!-- Joinery -->
+      <a class="p wl wl--cloud" href="joinery.html" aria-label="Joinery-Based Lamp Design" style="--x:255.6; --y:174; --w:88.5; --h:78">
+        <svg viewBox="0 0 90 80" aria-hidden="true"><use href="#shape-cloud" /></svg>
+        <span class="wl__txt" style="--tx:-3; --ty:22; --fs:14; --c:#fff">Joinery-Based<br />Lamp Design</span>
+        <img class="wl__img" src="assets/joinery-lamp-main.webp" alt="" style="--ix:73; --iy:35; --iw:24" />
+      </a>
+
+      <!-- Carousel -->
+      <a class="p wl wl--flower" href="carousel.html" aria-label="Carousel Designs" style="--x:130; --y:219; --w:85; --h:94">
+        <svg viewBox="0 0 86 95" aria-hidden="true"><use href="#shape-flower" /></svg>
+        <span class="wl__txt" style="--tx:9; --ty:33; --fs:14; --c:#8f1010">Carousel<br />Designs</span>
+        <img class="wl__img" src="assets/carousel-perfect-pour.webp" alt="" style="--ix:49; --iy:47; --iw:26" />
+      </a>
+
+      <!-- Rough-edged label shapes (SVG, reused above) -->
+      <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <defs>
+          <filter id="rough" x="-10%" y="-10%" width="120%" height="120%">
+            <feTurbulence type="fractalNoise" baseFrequency="0.09" numOctaves="2" seed="4" result="n" />
+            <feDisplacementMap in="SourceGraphic" in2="n" scale="4.5" xChannelSelector="R" yChannelSelector="G" />
+          </filter>
+          <g id="shape-star"   filter="url(#rough)"><polygon fill="#fff59b" points="65,3 80.5,50 128,50 89.5,79 104,127 65,98 26,127 40.5,79 2,50 49.5,50" /></g>
+          <g id="shape-oval"   filter="url(#rough)"><ellipse fill="#b9e2ff" cx="47" cy="32.5" rx="45" ry="30" /></g>
+          <g id="shape-cloud"  filter="url(#rough)" fill="#9b1111"><circle cx="24" cy="38" r="22" /><circle cx="48" cy="24" r="22" /><circle cx="68" cy="40" r="21" /><circle cx="44" cy="55" r="22" /><rect x="22" y="28" width="46" height="34" /></g>
+          <g id="shape-flower" filter="url(#rough)" fill="#ff7f7f"><circle cx="43" cy="22" r="19" /><circle cx="66" cy="38" r="19" /><circle cx="62" cy="64" r="19" /><circle cx="36" cy="73" r="19" /><circle cx="19" cy="52" r="19" /><circle cx="22" cy="28" r="17" /><circle cx="43" cy="47" r="26" /></g>
+        </defs>
+      </svg>
+    </div>
+  </section>
+
+
+
+</body>
+</html>
